@@ -24,7 +24,7 @@ When skills are published to **ClawHub** (clawhub.com):
 
 ### Production Agents
 
-**16 Agents Currently Available**:
+**17 Agents Currently Available**:
 
 | Agent | Domain | Description |
 |-------|--------|-------------|
@@ -39,6 +39,7 @@ When skills are published to **ClawHub** (clawhub.com):
 | [cs-product-analyst](product/cs-product-analyst.md) | Product | Product analytics, KPI design, experiment design |
 | [cs-engineering-lead](engineering-team/cs-engineering-lead.md) | Engineering | Engineering team coordination and incident management |
 | [cs-workspace-admin](engineering-team/cs-workspace-admin.md) | Engineering | Google Workspace administration via gws CLI |
+| [cs-debugging-specialist](engineering-team/cs-debugging-specialist.md) | Engineering | Systematic debugging of software issues with root cause analysis |
 | [cs-senior-engineer](engineering/cs-senior-engineer.md) | Engineering | Architecture decisions, code review, CI/CD setup |
 | [cs-growth-strategist](business-growth/cs-growth-strategist.md) | Business | Growth strategy and revenue optimization |
 | [cs-financial-analyst](finance/cs-financial-analyst.md) | Finance | Financial analysis, DCF valuation, SaaS metrics |

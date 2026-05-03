@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a **comprehensive skills library** for Claude AI and Claude Code - reusable, production-ready skill packages that bundle domain expertise, best practices, analysis tools, and strategic frameworks. The repository provides modular skills that teams can download and use directly in their workflows.
 
-**Current Scope:** 204 production-ready skills across 9 domains with 266 Python automation tools, 382 reference guides, 16 agents, and 17 slash commands.
+**Current Scope:** 204 production-ready skills across 9 domains with 266 Python automation tools, 382 reference guides, 17 agents, and 17 slash commands.
 
 **Key Distinction**: This is NOT a traditional application. It's a library of skill packages meant to be extracted and deployed by users into their own Claude workflows.
 
